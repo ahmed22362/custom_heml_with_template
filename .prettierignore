@@ -1,0 +1,7 @@
+# Ignore Helm template files to prevent formatting issues with template syntax
+templates/
+*.yaml
+*.yml
+
+# Ignore charts directory
+charts/
